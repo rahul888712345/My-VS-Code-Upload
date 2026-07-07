@@ -1,0 +1,52 @@
+/* Navbar Container */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #1a1a1a; /* Dark sleek background */
+  padding: 1rem 2rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Individual Links (React Router <Link> renders as an <a> tag) */
+nav a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.1rem;
+  font-weight: 500;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  transition: all 0.3s ease; /* Smooth transition for hover effects */
+}
+
+/* Hover Effect */
+nav a:hover {
+  color: #00adb5; /* Modern cyan highlight */
+  background-color: rgba(0, 173, 181, 0.1); /* Subtle background glow */
+}
+
+/* Optional: Style for a specific CTA button (like Register) */
+nav a[href="/register"] {
+  background-color: #00adb5;
+  color: #ffffff;
+}
+
+nav a[href="/register"]:hover {
+  background-color: #008087;
+  color: #ffffff;
+}
+
+/* Mobile Responsive Styling */
+@media (max-width: 700px) {
+  nav {
+    flex-direction: column;
+    gap: 1rem;
+    padding: 1.5rem;
+  }
+
+  nav a {
+    width: 100%;
+    text-align: center;
+  }
+}
